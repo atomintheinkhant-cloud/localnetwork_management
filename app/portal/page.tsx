@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function PortalPage(){return <main className="form-card card"><div className="eyebrow">Wi-Fi Access</div><h1>Voucher Portal</h1><p className="muted">Voucher အသုံးပြုခွင့် စစ်ဆေးမည့် Portal UI ဖြစ်ပါသည်။</p><div className="notice warning">Router Captive Portal Redirect နှင့် Internet Access Unlock ကို မချိတ်ဆက်ရသေးပါ။ Voucher Code ထည့်ခြင်းဖြင့် Internet ရပြီဟု မယူဆပါနှင့်။</div><p style={{marginTop:22}}><Link className="button secondary" href="/login">Admin Login</Link></p></main>;}
