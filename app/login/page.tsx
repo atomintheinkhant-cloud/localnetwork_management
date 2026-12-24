@@ -1,0 +1,2 @@
+import LoginForm from "./login-form";
+export default function LoginPage(){return <main className="form-card card"><div className="eyebrow">Local Network Management</div><h1>Admin Login</h1><p className="muted">Voucher များနှင့် Wi-Fi အသုံးပြုမှုကို စီမံရန် Admin Account ဖြင့် ဝင်ပါ။</p><LoginForm/><p className="muted" style={{fontSize:12,marginTop:24}}>Supabase Auth တွင် app_metadata.role ကို admin သတ်မှတ်ထားသော Account သာ Dashboard ဝင်နိုင်ပါသည်။</p></main>;}
